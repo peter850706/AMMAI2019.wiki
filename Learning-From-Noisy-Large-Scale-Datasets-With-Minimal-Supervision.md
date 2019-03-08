@@ -1,6 +1,12 @@
 ## Materials
-[Paper link](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Learning%20From%20Noisy%20Large-Scale%20Datasets%20With%20Minimal%20Supervision.pdf)
+* [Paper link](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Learning%20From%20Noisy%20Large-Scale%20Datasets%20With%20Minimal%20Supervision.pdf)
+
+* Model architecture
+
 ![Model architecture](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Figure%203.JPG)
+
+* Performance
+
 ![Performance](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Table%202.JPG)
 
 ## Summary
