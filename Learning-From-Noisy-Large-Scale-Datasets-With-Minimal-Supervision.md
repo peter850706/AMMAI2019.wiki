@@ -1,4 +1,7 @@
-## Paper link
+## Materials
+[Paper link](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Learning%20From%20Noisy%20Large-Scale%20Datasets%20With%20Minimal%20Supervision.pdf)
+![Model architecture](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Figure%203.JPG)
+![Performance](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-1/Table%202.JPG)
 
 ## Summary
 Fully supervised learning is impractical because acquiring the massive and clean labels is difficult. Hence, the authors present an approach to leverage a small amount of clean annotations in conjunction with large amounts of noisy data for image classification.
