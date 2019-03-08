@@ -1,3 +1,14 @@
+## Materials
+* [Paper link](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-2/ChestX-ray8_Hospital-scale%20Chest%20X-ray%20Database%20and%20Benchmarks%20on%20Weakly-Supervised%20Classification%20and%20Localization%20of%20Common%20Thorax%20Diseases.pdf)
+
+* Model architecture
+
+![Model architecture](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-2/Figure%202.JPG)
+
+* Performance
+
+![Performance](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-2/Table%204.JPG)
+
 ## Summary
 Most of the research works in medical field are evaluated on some small-to-middle scale datasets, which exists performance gaps when scaling up to real world applications. Therefore, the authors propose a large-scaled chest X-ray dataset consisting of 108948 images of 32717 subjects with eight disease labels. Moreover, they formulate a unified weakly-supervised multi-label image classification and disease localization framework based on the proposed dataset.
 
