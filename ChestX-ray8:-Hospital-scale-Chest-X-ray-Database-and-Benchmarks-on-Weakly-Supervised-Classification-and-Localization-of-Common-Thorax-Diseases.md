@@ -1,5 +1,5 @@
 ## Materials
-* [Paper link](https://github.com/peter850706/AMMAI2019/blob/master/materials/Week03-2/ChestX-ray8_Hospital-scale%20Chest%20X-ray%20Database%20and%20Benchmarks%20on%20Weakly-Supervised%20Classification%20and%20Localization%20of%20Common%20Thorax%20Diseases.pdf)
+* [Paper link](https://arxiv.org/abs/1705.02315)
 
 * Model architecture
 
