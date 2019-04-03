@@ -1,0 +1,11 @@
+## Materials
+* [Paper link](https://arxiv.org/pdf/1509.05472.pdf)
+
+## Summary
+This article presents an overview of the recent hashing approaches. Due to the explosive growth of data, designing efficient and accurate indexing methods becomes a critical issue, and Approximate Nearest Neighbors (ANNs) search is often enough for many practical applications. 
+
+Tree-based approaches such as KD tree could tackle this issue; however, it requires massive storage costs and would dramatically degrade when handling high-dimensional data. On the other hand, hashing methods repeatedly partition the entire dataset and derive a single hash ‘bit’ from each partitioning. This can lead to substantially reduced storage as they usually store only compact binary codes and it takes only constant query time. 
+
+Among these hashing methods, the randomized scheme of Locality-Sensitive Hashing (LSH) is one of the most popular choices. LSH provides asymptotic theoretical properties leading to performance guarantees that with high probabilities, it would return the same bit for the nearby data points in the original high-dimension space. However, LSH based randomized techniques suffer from several crucial drawbacks such as low recall rate and semantic gap caused by using simple distance or similarity metric. To tackle the aforementioned issues, many hashing methods have been proposed recently to leverage machine learning techniques to produce more effective hash codes. 
+
+Despite the tremendous progress in developing a large array of hashing techniques, several major issues remain open. First, unlike the locality sensitive hashing family, most of the learning-based hashing techniques lack the theoretical guarantees on the quality of returned neighbors. Second, most of the current hashing approaches are designed for given feature representations that tend to suffer from the semantic gap problem. One of the possible future directions is to integrate representation learning with binary code learning using advanced learning schemes such as deep neural network. Finally, designing efficient hashing approaches that can leverage heterogeneous features and multi-modal data will be of great interest.
