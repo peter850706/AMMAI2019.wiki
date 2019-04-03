@@ -5,3 +5,6 @@
 
 # Week 04 – Advanced Face Recognition and Beyond
 [Ranjan et al., Deep Learning for Understanding Faces: Machines May Be Just as Good, or Better, than Humans. IEEE Signal Processing Magazine 2018.](https://github.com/peter850706/AMMAI2019/wiki/Deep-Learning-for-Understanding-Faces:-Machines-May-Be-Just-as-Good,-or-Better,-than-Humans)
+
+# Week 06 – Advanced Hash Learning and Optimization
+[Wang et al., Learning to Hash for Indexing Big Data - A Survey. Proceedings of the IEEE, 2016.](https://github.com/peter850706/AMMAI2019/wiki/Learning-to-Hash-for-Indexing-Big-Data-%E2%80%93-A-Survey)
