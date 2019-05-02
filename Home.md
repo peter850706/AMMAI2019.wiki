@@ -9,5 +9,5 @@
 # Week 06 – Advanced Hash Learning and Optimization
 [Wang et al., Learning to Hash for Indexing Big Data - A Survey. Proceedings of the IEEE, 2016.](https://github.com/peter850706/AMMAI2019/wiki/Learning-to-Hash-for-Indexing-Big-Data-%E2%80%93-A-Survey)
 
-# Week 08 – Manifold Learning and Optimization
+# Week 08/09 – Manifold Learning and Optimization
 [Shuicheng Yan et al., Graph Embedding and Extensions: A General Framework for Dimensionality Reduction, PAMI 2007.](https://github.com/peter850706/AMMAI2019/wiki/Graph-Embedding-and-Extensions:-A-General-Framework-for-Dimensionality-Reduction)
