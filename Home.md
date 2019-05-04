@@ -14,3 +14,6 @@
 
 # Week 10 – Sparse Coding and Solvers
 [Chen et al. Scalable Face Image Retrieval Using Attribute-Enhanced Sparse Codewords. IEEE Trans. Multimedia 15(5): 1163-1173 (2013).](https://github.com/peter850706/AMMAI2019/wiki/Scalable-Face-Image-Retrieval-Using-Attribute-Enhanced-Sparse-Codewords)
+
+# Week 11 – Latent Semantic Analysis
+[Miao et al. Discovering Discrete Latent Topics with Neural Variational Inference. ICML 2017.](https://github.com/peter850706/AMMAI2019/wiki/Discovering-Discrete-Latent-Topics-with-Neural-Variational-Inference)
