@@ -17,3 +17,6 @@
 
 # Week 11 – Latent Semantic Analysis
 [Miao et al. Discovering Discrete Latent Topics with Neural Variational Inference. ICML 2017.](https://github.com/peter850706/AMMAI2019/wiki/Discovering-Discrete-Latent-Topics-with-Neural-Variational-Inference)
+
+# Week 12 – Automatic Neural Network Learning (AutoML) + Structure Learning
+[Dong et al. DPP-Net: Device-Aware Progressive Search for Pareto-Optimal Neural Architectures. ECCV 2018.](https://github.com/peter850706/AMMAI2019/wiki/DPP-Net:-Device-aware-Progressive-Search-for-Pareto-optimal-Neural-Architectures)
