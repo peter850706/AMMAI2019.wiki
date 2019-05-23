@@ -1,0 +1,5 @@
+## Materials
+* [Paper link](https://arxiv.org/abs/1704.04861)
+
+## Summary
+Recently the convolutional neural networks (CNNs) have achieved considerable success in the computer vision field. However, these networks are usually time-consuming and heavy resource usage. This paper presents an efficient model architecture called MobileNets, which extensively uses the depthwise separable convolutions to reduce the computation costs caused by the traditional convolutional operations. The authors also introduce width multiplier and resolution multiplier by trading off a reasonable amount of accuracy to reduce size and latency. They have applied their architecture to multiple tasks including image classification, object detection, face attributes classification, and so on. These extensive experiment results have demonstrated that their approach is effective to obtain an accurate, fast and small model compared to other popular backbones.
