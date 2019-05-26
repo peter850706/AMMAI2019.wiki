@@ -21,6 +21,9 @@
 # Week 12 – Automatic Neural Network Learning (AutoML) + Structure Learning
 [Dong et al. DPP-Net: Device-Aware Progressive Search for Pareto-Optimal Neural Architectures. ECCV 2018.](https://github.com/peter850706/AMMAI2019/wiki/DPP-Net:-Device-aware-Progressive-Search-for-Pareto-optimal-Neural-Architectures)
 
+# Week 13 – Deep Comprehension and Question and Answering
+[Seo et al. Bidirectional Attention Flow for Machine Comprehension, ICLR 2017.](https://github.com/peter850706/AMMAI2019/wiki/Bidirectional-Attention-Flow-for-Machine-Comprehension)
+
 # Week 14 – Efficient Computation for Deep Learning Methods
 [Howard et al. MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications. arXiv 2017.](https://github.com/peter850706/AMMAI2019/wiki/MobileNets:-Efficient-Convolutional-Neural-Networks-for-Mobile-Vision-Applications)
 
