@@ -28,3 +28,6 @@
 [Howard et al. MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications. arXiv 2017.](https://github.com/peter850706/AMMAI2019/wiki/MobileNets:-Efficient-Convolutional-Neural-Networks-for-Mobile-Vision-Applications)
 
 [Cheng et al. Model Compression and Acceleration for Deep Neural Networks: The Principles, Progress, and Challenges. IEEE Signal Processing Magazine 2018.](https://github.com/peter850706/AMMAI2019/wiki/Model-Compression-and-Acceleration-for-Deep-Neural-Networks:-The-Principles,-Progress,-and-Challenges)
+
+# Week 16 – Few (Zero)-Shot Learning
+[Chen et al. A Closer Look at Few-shot Classification. ICLR 2019.](https://github.com/peter850706/AMMAI2019/wiki/A-Closer-Look-at-Few-shot-Classification)
